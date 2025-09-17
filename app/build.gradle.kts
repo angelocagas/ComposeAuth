@@ -62,6 +62,7 @@ dependencies {
 
     implementation(platform("com.google.firebase:firebase-bom:34.2.0"))
     implementation("com.google.firebase:firebase-analytics")
+    implementation("com.google.firebase:firebase-auth")
 
     // Hilt
     implementation("com.google.dagger:hilt-android:2.52")
